@@ -13,6 +13,31 @@ export interface ExperienceItem {
 
 export const experiencesData: ExperienceItem[] = [
   {
+    id: "vitalira-ai-ads",
+    role: "AI Video Ads Specialist",
+    organization: "Vitalira",
+    location: "Germany (Remote)",
+    period: "Oct 2026 — Dec 2026",
+    type: "work",
+    description:
+      "Led AI video ad production for German direct-response Meta campaigns across wellness and supplement product lines, turning briefs and scripts into multi-hook video creatives at high weekly volume.",
+    achievements: [
+      "Produced and delivered 100+ ad briefs (300+ individual video variations across V1–V3 hooks) at a 19+ briefs/week production pace.",
+      "Created ads across UGC-style spokespersons, VSLs, stylized 3D & Pixar musical ads, and multi-character cinematic AI dramas.",
+      "Directed end-to-end AI visual generation, character continuity, voice cloning, lip-sync, sound design, and timed German captions.",
+      "Built automated Python & FFmpeg assembly and QA workflows to maintain consistent pacing, loudness, and subtitle accuracy at scale.",
+    ],
+    skills: [
+      "AI Video Production",
+      "Meta Direct-Response Ads",
+      "UGC & VSL",
+      "3D & Stylized Animation",
+      "Voice Cloning & Lip-Sync",
+      "FFmpeg & Python Pipelines",
+    ],
+    logo: "/assets/Images/vitalira-logo.png",
+  },
+  {
     id: "lrn-internship",
     role: "Full-Stack Web Developer Intern",
     organization: "La Rose Noire",

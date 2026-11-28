@@ -56,23 +56,27 @@ export const orderedProjects = [...projectsData].sort((a, b) => {
   return aRank - bRank;
 });
 
-// Newest ad work first.
+// Newest and most diverse Vitalira ad work first (1 hook per brief).
 export const videoAdDisplayOrder = [
-  "vsl-halsostodet",
-  "ugc-luvain",
-  "ugc-clairon",
-  "ugc-uvola",
-  "ugc-trimrx-2",
-  "pixar-smooche",
-  "ugc-trimrx",
-  "ugc-keyla",
-  "pixar-bedfoam",
-  "pixar-nivea",
-  "ugc-tights",
-  "ugc-moisturizer",
-  "ugc-headphone",
-  "ugc-sneaker",
-  "ugc-serum",
+  "vitalira-ugc-cortisol-14d",
+  "vitalira-vsl-aged-garlic",
+  "vitalira-ugc-oregano-bfcm",
+  "vitalira-3d-singing-drama",
+  "vitalira-ugc-wife-testimonial",
+  "vitalira-3d-cartoon-story",
+  "vitalira-vsl-two-oils",
+  "vitalira-vsl-microscope",
+  "vitalira-drama-bar-dialogue",
+  "vitalira-3d-talking-vessel",
+  "vitalira-3d-singing-foam",
+  "vitalira-ugc-dr-reinhardt",
+  "vitalira-vsl-endothelial",
+  "vitalira-ugc-garlic-bfcm",
+  "vitalira-drama-cortisol-story",
+  "vitalira-drama-pregnant-story",
+  "vitalira-drama-poolside",
+  "vitalira-3d-beer-belly-song",
+  "vitalira-vsl-eye-health",
 ] as const;
 
 const videoAdRank = new Map<string, number>(
@@ -101,10 +105,10 @@ export const impactMetrics = [
   {
     id: "advertising",
     eyebrow: "01 / AD PORTFOLIO",
-    value: String(videoAdsData.length),
-    unit: "ad examples",
+    value: "100+",
+    unit: "ad briefs delivered",
     description:
-      "Product videos across beauty, wellness, apparel, and consumer tech.",
+      "300+ Meta ad variations produced for Vitalira—curated below with 1 hook per featured brief.",
     href: "#films",
     action: "Explore the ad portfolio",
   },
@@ -113,7 +117,8 @@ export const impactMetrics = [
     eyebrow: "02 / CREATIVE FORMATS",
     value: String(new Set(videoAdsData.map((ad) => ad.category)).size),
     unit: "ad formats",
-    description: "UGC-style social creative, video sales letters, and stylized 3D product animation.",
+    description:
+      "UGC-style spokespersons, VSLs, stylized 3D & musical animation, and cinematic AI drama.",
     href: "#films",
     action: "Find your creative direction",
   },
