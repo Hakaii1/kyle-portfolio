@@ -13,18 +13,18 @@ export interface ExperienceItem {
 
 export const experiencesData: ExperienceItem[] = [
   {
-    id: "vitalira-ai-ads",
-    role: "AI Video Ads Specialist",
-    organization: "Vitalira",
-    location: "Germany (Remote)",
+    id: "dtc-wellness-nda",
+    role: "Freelance AI Video Ad Editor",
+    organization: "European Wellness DTC Brand (Under NDA)",
+    location: "Remote",
     period: "Oct 2026 — Dec 2026",
     type: "work",
     description:
-      "Led AI video ad production for German direct-response Meta campaigns across wellness and supplement product lines, turning briefs and scripts into multi-hook video creatives at high weekly volume.",
+      "Independent contractor leading high-volume AI video ad production for direct-response Meta campaigns, turning client briefs and scripts into multi-hook video creatives.",
     achievements: [
-      "Produced and delivered 100+ ad briefs (300+ individual video variations across V1–V3 hooks) at a 19+ briefs/week production pace.",
+      "Produced and delivered 100+ ad briefs (300+ individual video variations across multi-hook deliveries) at a 19+ briefs/week production pace.",
       "Created ads across UGC-style spokespersons, VSLs, stylized 3D & Pixar musical ads, and multi-character cinematic AI dramas.",
-      "Directed end-to-end AI visual generation, character continuity, voice cloning, lip-sync, sound design, and timed German captions.",
+      "Directed end-to-end AI visual generation, character continuity, voice cloning, lip-sync, sound design, and timed on-screen captions.",
       "Built automated Python & FFmpeg assembly and QA workflows to maintain consistent pacing, loudness, and subtitle accuracy at scale.",
     ],
     skills: [
@@ -35,7 +35,6 @@ export const experiencesData: ExperienceItem[] = [
       "Voice Cloning & Lip-Sync",
       "FFmpeg & Python Pipelines",
     ],
-    logo: "/assets/Images/vitalira-logo.png",
   },
   {
     id: "lrn-internship",

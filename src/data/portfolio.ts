@@ -56,27 +56,18 @@ export const orderedProjects = [...projectsData].sort((a, b) => {
   return aRank - bRank;
 });
 
-// Newest and most diverse Vitalira ad work first (1 hook per brief).
+// Newest ad work first (arranged so every 3-column row fills cleanly with 16:9 span-2 cards).
 export const videoAdDisplayOrder = [
-  "vitalira-ugc-cortisol-14d",
-  "vitalira-vsl-aged-garlic",
-  "vitalira-ugc-oregano-bfcm",
-  "vitalira-3d-singing-drama",
-  "vitalira-ugc-wife-testimonial",
-  "vitalira-3d-cartoon-story",
-  "vitalira-vsl-two-oils",
-  "vitalira-vsl-microscope",
-  "vitalira-drama-bar-dialogue",
-  "vitalira-3d-talking-vessel",
-  "vitalira-3d-singing-foam",
-  "vitalira-ugc-dr-reinhardt",
-  "vitalira-vsl-endothelial",
-  "vitalira-ugc-garlic-bfcm",
-  "vitalira-drama-cortisol-story",
-  "vitalira-drama-pregnant-story",
-  "vitalira-drama-poolside",
-  "vitalira-3d-beer-belly-song",
-  "vitalira-vsl-eye-health",
+  "vsl-halsostodet",
+  "ugc-uvola",
+  "pixar-smooche",
+  "ugc-keyla",
+  "ugc-trimrx-2",
+  "ugc-trimrx",
+  "pixar-bedfoam",
+  "pixar-nivea",
+  "ugc-tights",
+  "ugc-moisturizer",
 ] as const;
 
 const videoAdRank = new Map<string, number>(
@@ -108,7 +99,7 @@ export const impactMetrics = [
     value: "100+",
     unit: "ad briefs delivered",
     description:
-      "300+ Meta ad variations produced for Vitalira—curated below with 1 hook per featured brief.",
+      "300+ Meta ad variations produced across direct-response DTC campaigns.",
     href: "#films",
     action: "Explore the ad portfolio",
   },
